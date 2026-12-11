@@ -1,6 +1,6 @@
 # Merhaba, ben Emin Bulut 👋
 
-Bartın Üniversitesi'nde **Yapay Zekâ Operatörlüğü** okuyorum. **NEEKO Labs**'ta sosyal medya pazarlamasını yürütüyorum ve NEEKO'yu geliştiren ekipte yer alıyorum.
+Bartın Üniversitesi'nde **Yapay Zekâ Operatörlüğü** okuyorum. **NEEKO**'da (eski adıyla NeuroQubit AI) sosyal medya pazarlamasını yürütüyorum ve NEEKO'yu geliştiren ekipte yer alıyorum.
 
 ## Şu an ne yapıyorum
 - NEEKO'nun Instagram ve YouTube hesaplarını yönetiyorum: yapay zekâ ile video ve carousel üretimi, yayın takvimi, kalite kontrolü.
@@ -12,13 +12,13 @@ Bartın Üniversitesi'nde **Yapay Zekâ Operatörlüğü** okuyorum. **NEEKO Lab
 |---|---|
 | [StockMind](https://github.com/emnblt34-34/stockmind) | Küçük ve orta ölçekli işletmeler için stok yönetimi ve veri analizi (Next.js, Supabase) |
 | [Nabız](https://github.com/emnblt34-34/Nabiz) | Borsa öngörülebilirliği araştırması: teknik, duygu ve haber sinyalleri, örnek dışı testlerle (Python) |
-| [Neuro Web Studio](https://github.com/emnblt34-34/neuro-web-studio-website) | Web stüdyosu tanıtım sitesi (Next.js) |
+| [NeuroWeb Studio](https://github.com/emnblt34-34/neuro-web-studio-website) | Eski girişimim NeuroWeb Studio'nun web sitesi (Next.js) |
 
 ## Araçlar
 Claude Code · Codex · Cursor · Python · TypeScript · Next.js · ElevenLabs · Veo · ffmpeg
 
 ## İlgi alanlarım
-Yapay zekâ, ürün geliştirme, siber güvenlik
+Yapay zekâ, siber güvenlik, ürün geliştirme
 
 ## Bana ulaşın
 - E-posta: [emnblt3434@gmail.com](mailto:emnblt3434@gmail.com)
@@ -28,7 +28,7 @@ Yapay zekâ, ürün geliştirme, siber güvenlik
 
 # Hi, I'm Emin Bulut 👋
 
-I study **Artificial Intelligence Operations** at Bartın University. At **NEEKO Labs**, I run social media marketing and I'm part of the team building NEEKO.
+I study **Artificial Intelligence Operations** at Bartın University. At **NEEKO** (formerly NeuroQubit AI), I run social media marketing and I'm part of the team building NEEKO.
 
 ## What I'm doing now
 - Managing NEEKO's Instagram and YouTube accounts: AI-assisted video and carousel production, content calendar, quality control.
@@ -40,13 +40,13 @@ I study **Artificial Intelligence Operations** at Bartın University. At **NEEKO
 |---|---|
 | [StockMind](https://github.com/emnblt34-34/stockmind) | Inventory management and data analysis for small and medium businesses (Next.js, Supabase) |
 | [Nabız](https://github.com/emnblt34-34/Nabiz) | Stock-market predictability research: technical, sentiment and news signals, tested out-of-sample (Python) |
-| [Neuro Web Studio](https://github.com/emnblt34-34/neuro-web-studio-website) | Marketing site for a web studio (Next.js) |
+| [NeuroWeb Studio](https://github.com/emnblt34-34/neuro-web-studio-website) | Website of NeuroWeb Studio, my former venture (Next.js) |
 
 ## Tools
 Claude Code · Codex · Cursor · Python · TypeScript · Next.js · ElevenLabs · Veo · ffmpeg
 
 ## Interests
-Artificial intelligence, product development, cybersecurity
+Artificial intelligence, cybersecurity, product development
 
 ## Contact
 - Email: [emnblt3434@gmail.com](mailto:emnblt3434@gmail.com)
